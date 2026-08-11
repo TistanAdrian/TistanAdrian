@@ -10,13 +10,6 @@ Zároveň si rád hraju s novými technologiemi a nebojím se opravovat vlastní
 
 ---
 
-## 🎯 **Co mě motivuje**
-Chci se neustále posouvat. Fascinuje mě, jak věci fungují pod povrchem, a rád rozšiřuju svoje skilly tak, aby moje projekty byly pokaždé o kousek lepší.
-
-Baví mě stavět si vlastní workflow, učit se efektivně pracovat s nástroji a vytvářet projekty, které nejsou jen školní úkoly, ale něco, co má reálnou hodnotu.
-
----
-
 ## 🧩 **Tech Stack**
 ### Jazyky
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
